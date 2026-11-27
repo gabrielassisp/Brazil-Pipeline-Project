@@ -10,3 +10,7 @@ gha-creds-*.json
 *credentials*.json
 *service-account*.json
 *.pyc
+
+# Banco SQLite gerado localmente
+*.db
+!**/data/.gitkeep
